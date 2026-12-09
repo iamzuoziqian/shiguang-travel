@@ -38,6 +38,15 @@ https://ai-trip-planner-71847.app.workbuddy.host/
 - 酒店推荐为「住宿区域 + 选房建议」，具体房价房态请跳转对应平台查询。
 - 各平台跳转为公开搜索链接，不带任何商业返佣。
 
+## 仓库说明
+
+同一产品的两种形态分仓管理：
+
+| 仓库 | 内容 |
+|---|---|
+| **shiguang-travel**（本仓库） | 网页版。根目录 `index.html` + `sdk.js` 为线上可运行版本；`prototype/` 为 v2.0 设计原型 |
+| [shiguang-trip](https://github.com/iamzuoziqian/shiguang-trip) | 微信小程序版。`pages/` `utils/` `app.*` 为源码，`docs/PRD-v2.0.md` 为产品需求文档 |
+
 ## 作者
 
 左子仟 · 沈阳理工大学 · 自动化 · 2027 届 · 求职方向：产品经理
